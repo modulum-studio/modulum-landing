@@ -54,7 +54,7 @@ const projects: Project[] = [
   {
     id: "delyo",
     title: "Delyo",
-    tags: ["Flutter", "Dart", "Hive", "Provider"],
+    tags: ["Flutter", "Dart", "Hive", "Riverpod"],
     link: "https://play.google.com/store/apps/details?id=com.delyo.delyo",
     linkKind: "play",
     page: "/delyo",

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
 import SubpageShell from "@/components/layout/SubpageShell";
 import Reveal from "@/components/ui/Reveal";
@@ -9,27 +10,10 @@ import GradientCard from "@/components/ui/GradientCard";
 import IconBadge from "@/components/ui/IconBadge";
 import { GRADIENTS } from "@/lib/gradients";
 import { useLang } from "@/i18n/LanguageProvider";
-import icon from "@/assets/delyo/icon.png";
-import es0 from "@/assets/delyo/es/01_home.png";
-import es1 from "@/assets/delyo/es/02_matches.png";
-import es2 from "@/assets/delyo/es/03_match_detail.png";
-import es3 from "@/assets/delyo/es/04_players.png";
-import es4 from "@/assets/delyo/es/05_stats.png";
-import es5 from "@/assets/delyo/es/06_add_match.png";
-import en0 from "@/assets/delyo/en/01_home.png";
-import en1 from "@/assets/delyo/en/02_matches.png";
-import en2 from "@/assets/delyo/en/03_match_detail.png";
-import en3 from "@/assets/delyo/en/04_players.png";
-import en4 from "@/assets/delyo/en/05_stats.png";
-import en5 from "@/assets/delyo/en/06_add_match.png";
+import { delyoIcon, delyoShots } from "@/assets/delyo";
+import { DELYO_PLAY_URL } from "@/lib/site";
 
-const PLAY_URL = "https://play.google.com/store/apps/details?id=com.delyo.delyo";
 const section = "relative border-t border-neutral-200/70 py-20 md:py-28 px-6 md:px-12";
-
-const shots = {
-  es: [es0, es1, es2, es3, es4, es5],
-  en: [en0, en1, en2, en3, en4, en5],
-};
 
 const Svg = ({ children }: { children: ReactNode }) => (
   <svg
@@ -58,10 +42,14 @@ const featureIcons = [
 export default function DelyoContent() {
   const { t, lang } = useLang();
   const d = t.delyo;
+  const otherVersion =
+    usePathname() === "/es/delyo"
+      ? { href: "/delyo", lang: "en", label: "English version" }
+      : { href: "/es/delyo", lang: "es", label: "Versión en español" };
 
   const playButton = (
     <a
-      href={PLAY_URL}
+      href={DELYO_PLAY_URL}
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center px-7 py-3 bg-neutral-900 text-white rounded-full font-medium hover:bg-neutral-700 transition-colors"
@@ -77,6 +65,9 @@ export default function DelyoContent() {
           <p className="text-center md:text-left">
             <strong className="text-neutral-700">{d.footer.notice}</strong> {d.footer.noticeText}
           </p>
+          <a href={otherVersion.href} hrefLang={otherVersion.lang} lang={otherVersion.lang} className="hover:text-neutral-900 transition-colors">
+            {otherVersion.label}
+          </a>
           <a href="/privacy" className="hover:text-neutral-900 transition-colors">{d.footer.privacy}</a>
         </>
       }
@@ -88,10 +79,12 @@ export default function DelyoContent() {
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
               {d.status}
             </span>
-            <Image src={icon} alt="" width={96} height={96} loading="eager" className="mx-auto mb-6 rounded-[1.35rem] shadow-lg" />
-            <h1 className="text-6xl md:text-8xl font-bold tracking-tight text-neutral-900 mb-6">Delyo</h1>
-            <div className="w-16 h-1 rounded-full mx-auto mb-8" style={{ background: GRADIENTS.brand }} />
-            <p className="text-2xl md:text-3xl text-neutral-700 font-light max-w-3xl mx-auto mb-4">{d.tagline}</p>
+            <Image src={delyoIcon} alt="" width={96} height={96} loading="eager" className="mx-auto mb-6 rounded-[1.35rem] shadow-lg" />
+            <h1>
+              <span className="block text-6xl md:text-8xl font-bold tracking-tight text-neutral-900 mb-6">Delyo</span>
+              <span className="block w-16 h-1 rounded-full mx-auto mb-8" style={{ background: GRADIENTS.brand }} />
+              <span className="block text-2xl md:text-3xl text-neutral-700 font-light max-w-3xl mx-auto mb-4">{d.tagline}</span>
+            </h1>
             <p className="text-lg md:text-xl text-neutral-500 max-w-2xl mx-auto leading-relaxed mb-10">{d.sub}</p>
             {playButton}
           </Reveal>
@@ -102,13 +95,13 @@ export default function DelyoContent() {
         <div className="max-w-4xl mx-auto">
           <SectionHeader title={d.screens.title} subtitle={d.screens.subtitle} />
           <ul className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
-            {shots[lang].map((shot, i) => (
+            {delyoShots[lang].map((shot, i) => (
               <li key={d.screens.items[i]}>
                 <Reveal delay={(i % 3) * 100}>
                   <figure>
                     <Image
                       src={shot}
-                      alt={d.screens.items[i]}
+                      alt={`Delyo: ${d.screens.items[i]}`}
                       sizes="(min-width: 768px) 270px, 45vw"
                       className="w-full h-auto rounded-2xl border border-neutral-200 shadow-xl shadow-neutral-300/30"
                     />

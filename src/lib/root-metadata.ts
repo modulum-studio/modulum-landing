@@ -1,11 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import { LanguageProvider } from "@/i18n/LanguageProvider";
+import { SITE_URL } from "./site";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-
-const SITE_URL = "https://modulumstudio.com";
 const title = "Modulum Studio — Software built out of curiosity";
 const description =
   "Modulum Studio is Ivan Mendez's personal lab: software projects built out of curiosity, from mobile prototypes to product ideas. Kotlin, Flutter, Swift, Next.js and more.";
@@ -60,7 +55,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const jsonLd = {
+export const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -91,28 +86,5 @@ const jsonLd = {
       inLanguage: ["en", "es"],
       publisher: { "@id": `${SITE_URL}/#organization` },
     },
-    {
-      "@type": "MobileApplication",
-      name: "Delyo",
-      operatingSystem: "Android",
-      applicationCategory: "SportsApplication",
-      url: "https://play.google.com/store/apps/details?id=com.delyo.delyo",
-      author: { "@id": `${SITE_URL}/#organization` },
-    },
   ],
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} font-sans`}>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <LanguageProvider>{children}</LanguageProvider>
-      </body>
-    </html>
-  );
-}

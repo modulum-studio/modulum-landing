@@ -1,11 +1,15 @@
 import { ImageResponse } from "next/og";
-import { loadOgFonts } from "@/lib/og-fonts";
+import type { Lang } from "@/i18n/dictionary";
+import { loadOgFonts } from "./og-fonts";
 
-export const alt = "Delyo — padel match tracker for Android";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const delyoOgSize = { width: 1200, height: 630 };
 
-export default async function DelyoOpengraphImage() {
+const copy: Record<Lang, { subtitle: string; chips: string[] }> = {
+  en: { subtitle: "Track your padel matches", chips: ["Android", "Offline", "No account"] },
+  es: { subtitle: "Apunta tus partidos de pádel", chips: ["Android", "Sin conexión", "Sin cuenta"] },
+};
+
+export async function renderDelyoOgImage(lang: Lang) {
   const fonts = await loadOgFonts();
   return new ImageResponse(
     (
@@ -27,9 +31,9 @@ export default async function DelyoOpengraphImage() {
           <div style={{ fontSize: 30, marginLeft: 16, color: "#525252", fontWeight: 600 }}>Modulum Studio</div>
         </div>
         <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -5, lineHeight: 1 }}>Delyo</div>
-        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>Track your padel matches</div>
+        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>{copy[lang].subtitle}</div>
         <div style={{ display: "flex", marginTop: 44 }}>
-          {["Android", "Offline", "No account"].map((l) => (
+          {copy[lang].chips.map((l) => (
             <div
               key={l}
               style={{
@@ -48,6 +52,6 @@ export default async function DelyoOpengraphImage() {
         </div>
       </div>
     ),
-    { ...size, fonts }
+    { ...delyoOgSize, fonts }
   );
 }

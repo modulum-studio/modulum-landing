@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 import WorklogContent from "@/components/worklog/WorklogContent";
 
 const title = "Worklog — Hours suggested from your Git commits";
@@ -22,8 +23,8 @@ const jsonLd = {
   operatingSystem: "macOS 14 or later",
   applicationCategory: "BusinessApplication",
   creativeWorkStatus: "In development",
-  url: "https://modulumstudio.com/worklog",
-  author: { "@type": "Organization", name: "Modulum Studio", url: "https://modulumstudio.com" },
+  url: `${SITE_URL}/worklog`,
+  author: { "@type": "Organization", name: "Modulum Studio", url: SITE_URL },
 };
 
 export default function WorklogPage() {

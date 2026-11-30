@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 import KompkitContent from "@/components/kompkit/KompkitContent";
 
 const title = "KompKit — Cross-Platform Utility Library";
@@ -24,8 +25,8 @@ const jsonLd = {
   license: "https://github.com/Kompkit/KompKit/blob/main/LICENSE",
   version: "0.4.1-alpha.0",
   creativeWorkStatus: "Unmaintained",
-  url: "https://modulumstudio.com/kompkit",
-  author: { "@type": "Organization", name: "Modulum Studio", url: "https://modulumstudio.com" },
+  url: `${SITE_URL}/kompkit`,
+  author: { "@type": "Organization", name: "Modulum Studio", url: SITE_URL },
 };
 
 export default function KompkitPage() {

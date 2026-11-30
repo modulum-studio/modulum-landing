@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import Hero from "@/components/sections/Hero";
 import StudioSection from "@/components/sections/StudioSection";
 import WorkSection from "@/components/sections/WorkSection";
@@ -34,6 +35,11 @@ export default function Home() {
           <footer className="border-t border-neutral-200 py-10">
             <div className="max-w-5xl mx-auto px-6 md:px-12 flex flex-col sm:flex-row justify-between items-center gap-3 text-sm text-neutral-500">
               <p>© {currentYear} Modulum Studio</p>
+              <nav className="flex gap-5" aria-label="Projects">
+                <Link href="/delyo" className="hover:text-neutral-900 transition-colors">Delyo</Link>
+                <Link href="/worklog" className="hover:text-neutral-900 transition-colors">Worklog</Link>
+                <Link href="/kompkit" className="hover:text-neutral-900 transition-colors">KompKit</Link>
+              </nav>
               <p className="text-xs tracking-wide">{t.footer.made}</p>
             </div>
           </footer>

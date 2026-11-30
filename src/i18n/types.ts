@@ -32,6 +32,7 @@ export interface Dictionary {
     closeModal: string;
     viewOnGithub: string;
     viewPage: string;
+    status: { development: string; unmaintained: string };
     getOnPlay: string;
     projects: Record<string, { type: string; short: string; full: string }>;
   };
@@ -85,9 +86,20 @@ export interface Dictionary {
       viewNpm: string;
       viewPub: string;
     };
-    alpha: { pill: string; title: string; text: string; source: string; feedback: string };
-    road: { title: string; subtitle: string; items: { title: string; text: string }[] };
+    discontinued: { title: string; text: string; source: string; issues: string };
     footer: { notice: string; noticeText: string; privacy: string; license: string };
+  };
+  worklog: {
+    status: string;
+    tagline: string;
+    sub: string;
+    screenshotNote: string;
+    features: { title: string; subtitle: string; items: { title: string; text: string }[] };
+    flow: { title: string; subtitle: string; menuCaption: string; reportCaption: string };
+    privacy: { title: string; text: string };
+    contact: { title: string; text: string; button: string };
+    alt: { draft: string; menu: string; report: string };
+    footer: { notice: string; noticeText: string };
   };
   footer: { made: string };
 }

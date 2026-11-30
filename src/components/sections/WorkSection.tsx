@@ -32,6 +32,13 @@ const ExternalLinkIcon = () => (
   </svg>
 );
 
+const StatusBadge = ({ status, label }: { status: "development" | "unmaintained"; label: string }) => (
+  <span className="inline-flex items-center gap-2 px-3 py-1 text-xs font-medium rounded-full bg-white border border-neutral-200 text-neutral-600">
+    <span className={`w-1.5 h-1.5 rounded-full ${status === "development" ? "bg-amber-500" : "bg-neutral-400"}`} />
+    {label}
+  </span>
+);
+
 interface Project {
   id: string;
   title: string;
@@ -40,6 +47,7 @@ interface Project {
   page?: string;
   linkKind?: "github" | "play";
   main?: boolean;
+  status?: "development" | "unmaintained";
 }
 
 const projects: Project[] = [
@@ -50,6 +58,13 @@ const projects: Project[] = [
     link: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419",
     linkKind: "play",
     main: true,
+  },
+  {
+    id: "worklog",
+    title: "Worklog",
+    tags: ["Swift 6", "SwiftUI", "macOS", "Git"],
+    page: "/worklog",
+    status: "development",
   },
   {
     id: "cryptotracker",
@@ -72,6 +87,7 @@ const projects: Project[] = [
     link: "https://github.com/Kompkit/kompkit",
     page: "/kompkit",
     linkKind: "github",
+    status: "unmaintained",
   },
 ];
 
@@ -161,9 +177,14 @@ export default function WorkSection() {
 
               <GradientCard gradient={GRADIENTS.brand} innerClassName="p-8 md:p-10 shadow-xl shadow-neutral-300/30 cursor-pointer">
                 <div onClick={() => setModalIndex(currentIndex)} className="text-center px-2 md:px-8">
-                  <span className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-neutral-50 border border-neutral-100 text-neutral-500 mb-4">
-                    {typeLabel(projects[currentIndex])}
-                  </span>
+                  <div className="flex flex-wrap justify-center gap-2 mb-4">
+                    <span className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-neutral-50 border border-neutral-100 text-neutral-500">
+                      {typeLabel(projects[currentIndex])}
+                    </span>
+                    {projects[currentIndex].status && (
+                      <StatusBadge status={projects[currentIndex].status} label={d.status[projects[currentIndex].status]} />
+                    )}
+                  </div>
                   <h3 className="text-3xl md:text-4xl font-bold tracking-tight text-neutral-900 mb-3">
                     {projects[currentIndex].title}
                   </h3>
@@ -264,9 +285,12 @@ export default function WorkSection() {
 
             {/* Content */}
             <div>
-              <span className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-neutral-50 border border-neutral-100 text-neutral-500 mb-4">
-                {typeLabel(selectedProject)}
-              </span>
+              <div className="flex flex-wrap gap-2 mb-4 pr-12">
+                <span className="inline-block px-3 py-1 text-xs font-medium rounded-full bg-neutral-50 border border-neutral-100 text-neutral-500">
+                  {typeLabel(selectedProject)}
+                </span>
+                {selectedProject.status && <StatusBadge status={selectedProject.status} label={d.status[selectedProject.status]} />}
+              </div>
               <h3 className="text-3xl md:text-4xl font-bold tracking-tight text-neutral-900 mb-6">
                 {selectedProject.title}
               </h3>
@@ -293,7 +317,7 @@ export default function WorkSection() {
                     href={selectedProject.page}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-neutral-900 hover:bg-neutral-700 text-white rounded-full font-medium transition-colors"
                   >
-                    {d.viewPage}
+                    {d.viewPage} {selectedProject.title}
                   </Link>
                 )}
                 {selectedProject.link && (

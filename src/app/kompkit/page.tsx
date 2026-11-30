@@ -3,7 +3,7 @@ import KompkitContent from "@/components/kompkit/KompkitContent";
 
 const title = "KompKit — Cross-Platform Utility Library";
 const description =
-  "Cross-platform utility library with conceptual API parity for TypeScript, Kotlin, and Dart. Same functions, same behavior, adapted to each platform.";
+  "A cross-platform utility library for TypeScript, Kotlin and Dart. No longer maintained: the code remains available for reference.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -22,7 +22,8 @@ const jsonLd = {
   codeRepository: "https://github.com/Kompkit/KompKit",
   programmingLanguage: ["TypeScript", "Kotlin", "Dart"],
   license: "https://github.com/Kompkit/KompKit/blob/main/LICENSE",
-  version: "0.4.0-alpha.0",
+  version: "0.4.1-alpha.0",
+  creativeWorkStatus: "Unmaintained",
   url: "https://modulumstudio.com/kompkit",
   author: { "@type": "Organization", name: "Modulum Studio", url: "https://modulumstudio.com" },
 };

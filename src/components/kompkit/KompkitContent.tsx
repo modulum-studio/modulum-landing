@@ -10,7 +10,7 @@ import { GRADIENTS } from "@/lib/gradients";
 import { useLang } from "@/i18n/LanguageProvider";
 
 const REPO = "https://github.com/Kompkit/KompKit";
-const VERSION = "v0.4.0-alpha.0";
+const VERSION = "v0.4.1-alpha.0";
 const section = "relative border-t border-neutral-200/70 py-20 md:py-28 px-6 md:px-12";
 
 const Svg = ({ children }: { children: ReactNode }) => (
@@ -25,12 +25,6 @@ const parityIcons = [
   <Svg key="behavior"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" {...stroke} /></Svg>,
   <Svg key="native"><circle cx="12" cy="12" r="3" {...stroke} /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" {...stroke} /></Svg>,
   <Svg key="switch"><path d="M4 8h13l-3-3M20 16H7l3 3" {...stroke} /></Svg>,
-];
-
-const roadIcons = [
-  <Svg key="more"><path d="M4 5.5A1.5 1.5 0 015.5 4H20v16H5.5A1.5 1.5 0 014 18.5v-13zM4 18.5A1.5 1.5 0 015.5 17H20" {...stroke} /></Svg>,
-  <Svg key="stable"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.4 2.4-2.6-.6-.6-2.6 2.6-2.2z" {...stroke} /></Svg>,
-  <Svg key="platforms"><circle cx="12" cy="12" r="9" {...stroke} /><ellipse cx="12" cy="12" rx="3.5" ry="9" {...stroke} /><path d="M3 12h18" {...stroke} /></Svg>,
 ];
 
 const utilities = [
@@ -53,9 +47,10 @@ const GithubIcon = () => (
   </svg>
 );
 
-const ChatIcon = () => (
+const InfoIcon = () => (
   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.4A8 8 0 1121 12z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+    <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.8" />
+    <path d="M12 11v5M12 8h.01" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
   </svg>
 );
 
@@ -94,7 +89,7 @@ export default function KompkitContent() {
       code: "DT",
       title: "Flutter",
       sub: d.start.flutterSub,
-      install: `flutter pub add kompkit_core:^0.4.0-alpha.0`,
+      install: `flutter pub add kompkit_core:^0.4.1-alpha.0`,
       href: "https://pub.dev/packages/kompkit_core",
       cta: d.start.viewPub,
       published: true,
@@ -128,8 +123,8 @@ export default function KompkitContent() {
         <div className="max-w-5xl mx-auto">
           <Reveal>
             <span className="inline-flex items-center gap-2 px-3 py-1 mb-8 text-xs font-medium rounded-full bg-white border border-neutral-200 text-neutral-600">
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-              {VERSION}
+              <span className="w-1.5 h-1.5 rounded-full bg-neutral-400" />
+              {d.discontinued.title} · {VERSION}
             </span>
             <h1 className="text-6xl md:text-8xl font-bold tracking-tight text-neutral-900 mb-6">KompKit</h1>
             <div className="w-16 h-1 rounded-full mx-auto mb-8" style={{ background: GRADIENTS.brand }} />
@@ -139,6 +134,29 @@ export default function KompkitContent() {
               <Pill>TypeScript</Pill>
               <Pill>Kotlin</Pill>
               <Pill>Dart</Pill>
+            </div>
+            <div className="max-w-2xl mx-auto mt-12 bg-white border border-neutral-200 rounded-2xl p-6 md:p-8">
+              <p className="text-neutral-600 leading-relaxed mb-6">{d.discontinued.text}</p>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center">
+                <a
+                  href={`${REPO}#known-issues`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-neutral-900 text-white rounded-full font-medium hover:bg-neutral-700 transition-colors"
+                >
+                  <InfoIcon />
+                  {d.discontinued.issues}
+                </a>
+                <a
+                  href={REPO}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-medium border border-neutral-300 text-neutral-900 hover:border-neutral-900 transition-colors"
+                >
+                  <GithubIcon />
+                  {d.discontinued.source}
+                </a>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -207,57 +225,6 @@ export default function KompkitContent() {
                   ) : (
                     <p className="mt-6 text-sm text-neutral-500">{d.start.androidNote}</p>
                   )}
-                </GradientCard>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className={section}>
-        <div className="max-w-3xl mx-auto text-center">
-          <Reveal>
-            <span className="inline-flex items-center gap-3 px-5 py-2 mb-8 text-sm font-medium rounded-full bg-white border border-neutral-200 text-neutral-700">
-              <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
-              {d.alpha.pill} · {VERSION}
-            </span>
-            <h2 className="text-4xl md:text-6xl font-bold tracking-tight text-neutral-900 mb-6">{d.alpha.title}</h2>
-            <div className="w-12 h-1 rounded-full mx-auto mb-6" style={{ background: GRADIENTS.brand }} />
-            <p className="text-lg md:text-xl text-neutral-500 leading-relaxed mb-10">{d.alpha.text}</p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href={REPO}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3 bg-neutral-900 text-white rounded-full font-medium hover:bg-neutral-700 transition-colors"
-              >
-                <GithubIcon />
-                {d.alpha.source}
-              </a>
-              <a
-                href={`${REPO}/discussions`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full font-medium border border-neutral-300 text-neutral-900 hover:border-neutral-900 transition-colors"
-              >
-                <ChatIcon />
-                {d.alpha.feedback}
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className={`${section} bg-white/60`}>
-        <div className="max-w-5xl mx-auto">
-          <SectionHeader title={d.road.title} subtitle={d.road.subtitle} />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {d.road.items.map((item, i) => (
-              <Reveal key={item.title} delay={i * 100}>
-                <GradientCard gradient={GRADIENTS.brand} className="h-full" innerClassName="p-8 text-center flex flex-col items-center">
-                  <IconBadge className="w-14 h-14 mb-5">{roadIcons[i]}</IconBadge>
-                  <h3 className="text-xl font-semibold text-neutral-900 mb-2">{item.title}</h3>
-                  <p className="text-[15px] text-neutral-500 leading-relaxed">{item.text}</p>
                 </GradientCard>
               </Reveal>
             ))}

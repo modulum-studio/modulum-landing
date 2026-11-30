@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { loadOgFonts } from "@/lib/og-fonts";
 
-export const alt = "KompKit — cross-platform utility library for TypeScript, Kotlin and Dart";
+export const alt = "KompKit — cross-platform utility library for TypeScript, Kotlin and Dart (no longer maintained)";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,7 +27,7 @@ export default async function KompkitOpengraphImage() {
           <div style={{ fontSize: 30, marginLeft: 16, color: "#525252", fontWeight: 600 }}>Modulum Studio</div>
         </div>
         <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -5, lineHeight: 1 }}>KompKit</div>
-        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>Cross-platform utility library</div>
+        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>Cross-platform utility library · No longer maintained</div>
         <div style={{ display: "flex", marginTop: 44 }}>
           {["TypeScript", "Kotlin", "Dart"].map((l) => (
             <div

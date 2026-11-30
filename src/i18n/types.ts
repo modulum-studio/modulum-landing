@@ -89,6 +89,16 @@ export interface Dictionary {
     discontinued: { title: string; text: string; source: string; issues: string };
     footer: { notice: string; noticeText: string; privacy: string; license: string };
   };
+  delyo: {
+    status: string;
+    tagline: string;
+    sub: string;
+    play: string;
+    screens: { title: string; subtitle: string; note: string; items: string[] };
+    features: { title: string; subtitle: string; items: { title: string; text: string }[] };
+    privacy: { title: string; text: string };
+    footer: { notice: string; noticeText: string; privacy: string };
+  };
   worklog: {
     status: string;
     tagline: string;

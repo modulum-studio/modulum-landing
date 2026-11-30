@@ -53,10 +53,11 @@ interface Project {
 const projects: Project[] = [
   {
     id: "delyo",
-    title: "DelYo",
+    title: "Delyo",
     tags: ["Flutter", "Dart", "Hive", "Provider"],
-    link: "https://play.google.com/store/apps/details?id=com.delyo.delyo&hl=es_419",
+    link: "https://play.google.com/store/apps/details?id=com.delyo.delyo",
     linkKind: "play",
+    page: "/delyo",
     main: true,
   },
   {

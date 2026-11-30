@@ -190,6 +190,35 @@ export const en: Dictionary = {
       license: "MIT License",
     },
   },
+  delyo: {
+    status: "Available on Android",
+    tagline: "Track your padel matches and find out who you win with",
+    sub: "Your padel history, on your phone. No account, no ads, no connection needed.",
+    play: "Get it on Google Play",
+    screens: {
+      title: "Inside the app",
+      subtitle: "Log a match in a few taps and see how you are doing",
+      note: "Screenshots with sample data",
+      items: ["Home", "My matches", "Match details", "Players", "Stats", "Add match"],
+    },
+    features: {
+      title: "What it does",
+      subtitle: "From logging a score to understanding your game",
+      items: [
+        { title: "Every match", text: "Friendly, league and tournament matches, with set-by-set scores, partner, opponents, place, duration and notes." },
+        { title: "Form and stats", text: "Your form and streaks, results by match type and playing side, and an activity calendar." },
+        { title: "Partners and rivals", text: "Your results with each partner and against each rival, and the head-to-head record on every match." },
+        { title: "Share results", text: "Turn a match into an image in three styles and two formats. You choose whether names and place appear." },
+        { title: "Offline rulebook", text: "Searchable rules and common doubts, based on the official FIP Rules of Padel (2026)." },
+        { title: "Your way", text: "Optional reminders, an Android widget, light or dark theme, six languages and CSV export." },
+      ],
+    },
+    privacy: {
+      title: "Your matches stay on your phone",
+      text: "No sign-up, no ads, no analytics and no server of its own. Your data only leaves when you choose to export or share it.",
+    },
+    footer: { notice: "Delyo", noticeText: "is a Modulum Studio product.", privacy: "Privacy" },
+  },
   worklog: {
     status: "In development",
     tagline: "Your hours, suggested from your commits",

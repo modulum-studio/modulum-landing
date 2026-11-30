@@ -190,6 +190,35 @@ export const es: Dictionary = {
       license: "Licencia MIT",
     },
   },
+  delyo: {
+    status: "Disponible en Android",
+    tagline: "Registra tus partidos de pádel y descubre con quién ganas",
+    sub: "Tu historial de pádel, en tu móvil. Sin cuenta, sin anuncios y sin necesidad de conexión.",
+    play: "Descárgala en Google Play",
+    screens: {
+      title: "La app por dentro",
+      subtitle: "Apunta un partido en unos toques y mira cómo vas",
+      note: "Capturas con datos de ejemplo",
+      items: ["Inicio", "Mis partidos", "Detalle del partido", "Jugadores", "Estadísticas", "Añadir partido"],
+    },
+    features: {
+      title: "Qué hace",
+      subtitle: "De apuntar el resultado a entender tu juego",
+      items: [
+        { title: "Todos tus partidos", text: "Amistosos, de liga y de torneo, con el marcador set a set, compañero, rivales, lugar, duración y notas." },
+        { title: "Forma y estadísticas", text: "Tu forma y tus rachas, resultados por tipo de partido y lado de juego, y un calendario de actividad." },
+        { title: "Compañeros y rivales", text: "Cómo te va con cada compañero y contra cada rival, y el cara a cara de cada partido." },
+        { title: "Comparte resultados", text: "Convierte un partido en una imagen en tres estilos y dos formatos. Tú decides si aparecen nombres y lugar." },
+        { title: "Reglamento sin conexión", text: "Reglas con buscador y dudas frecuentes, basadas en el reglamento oficial de la FIP de 2026." },
+        { title: "A tu manera", text: "Recordatorios opcionales, widget en Android, tema claro u oscuro, seis idiomas y exportación a CSV." },
+      ],
+    },
+    privacy: {
+      title: "Tus partidos se quedan en tu móvil",
+      text: "Sin registro, sin anuncios, sin analítica y sin servidor propio. Tus datos solo salen cuando decides exportarlos o compartirlos.",
+    },
+    footer: { notice: "Delyo", noticeText: "es un producto de Modulum Studio.", privacy: "Privacidad" },
+  },
   worklog: {
     status: "En desarrollo",
     tagline: "Tus horas, propuestas a partir de tus commits",

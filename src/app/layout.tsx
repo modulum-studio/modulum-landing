@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "Flutter",
     "Swift",
     "Next.js",
-    "DelYo",
+    "Delyo",
     "KompKit",
     "Canary Islands",
   ],
@@ -93,7 +93,7 @@ const jsonLd = {
     },
     {
       "@type": "MobileApplication",
-      name: "DelYo",
+      name: "Delyo",
       operatingSystem: "Android",
       applicationCategory: "SportsApplication",
       url: "https://play.google.com/store/apps/details?id=com.delyo.delyo",

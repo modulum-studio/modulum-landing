@@ -4,7 +4,7 @@ import WorklogContent from "@/components/worklog/WorklogContent";
 
 const title = "Worklog — Hours suggested from your Git commits";
 const description =
-  "A native macOS app that reads your local Git repositories, drafts your working hours and creates reports and pro formas. In development.";
+  "A native macOS app that drafts your working hours from Git commits and calendar meetings, and creates reports and pro formas. In development.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

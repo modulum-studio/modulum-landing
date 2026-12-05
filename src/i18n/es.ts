@@ -221,16 +221,16 @@ export const es: Dictionary = {
   },
   worklog: {
     status: "En desarrollo",
-    tagline: "Tus horas, propuestas a partir de tus commits",
+    tagline: "Tus horas, propuestas a partir de tus commits y reuniones",
     sub: "Revisa el borrador y genera informes o proformas en PDF y CSV.",
     screenshotNote: "Captura con datos de ejemplo",
     features: {
       title: "Qué hace",
       subtitle: "El resultado es siempre un borrador que revisas tú",
       items: [
-        { title: "Borrador automático", text: "Lee tus repos Git locales y estima en qué has trabajado y cuánto tiempo." },
+        { title: "Borrador automático", text: "Lee tus repos Git locales y tu calendario, y estima en qué has trabajado y cuánto tiempo." },
         { title: "Tú tienes la última palabra", text: "Cada estimación se puede revisar, corregir o borrar." },
-        { title: "Cronómetro y horas a mano", text: "Para investigación, reuniones y trabajo que no deja commits." },
+        { title: "Cronómetro y horas a mano", text: "Para investigación, diseño y trabajo que no deja commits." },
         { title: "En la barra de menús", text: "Las horas de hoy y de la semana, siempre a la vista." },
         { title: "Proyectos", text: "Agrupa varios repos en un mismo proyecto, con su tarifa y su cliente." },
         { title: "Informes y proformas", text: "PDF en dos diseños, con color, logo y cinco idiomas. También CSV." },
@@ -244,7 +244,7 @@ export const es: Dictionary = {
     },
     privacy: {
       title: "Tu código no sale de tu Mac",
-      text: "El análisis se hace en tu equipo y tus horas se guardan en él. La app no tiene código de red.",
+      text: "El análisis se hace en tu equipo y tus horas se guardan en él. La app no tiene código de red. Está prevista una cuenta opcional para usarlo también desde la web, el móvil o Windows; sin ella seguirá funcionando igual.",
     },
     contact: {
       title: "¿Te interesa?",

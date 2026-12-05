@@ -221,16 +221,16 @@ export const en: Dictionary = {
   },
   worklog: {
     status: "In development",
-    tagline: "Your hours, suggested from your commits",
+    tagline: "Your hours, suggested from your commits and meetings",
     sub: "Review the draft and create reports or pro formas as PDF and CSV.",
     screenshotNote: "App shown in Spanish, with sample data",
     features: {
       title: "What it does",
       subtitle: "The result is always a draft that you review",
       items: [
-        { title: "Automatic draft", text: "Reads your local Git repos and estimates what you worked on and for how long." },
+        { title: "Automatic draft", text: "Reads your local Git repos and your calendar, and estimates what you worked on and for how long." },
         { title: "You have the final say", text: "Every estimate can be reviewed, fixed or removed." },
-        { title: "Timer and manual hours", text: "For research, meetings and work that leaves no commits." },
+        { title: "Timer and manual hours", text: "For research, design and work that leaves no commits." },
         { title: "In the menu bar", text: "Today’s and this week’s hours, always in sight." },
         { title: "Projects", text: "Group several repos into one project, with its own rate and client." },
         { title: "Reports and pro formas", text: "PDF in two designs, with colour, logo and five languages. CSV too." },
@@ -244,7 +244,7 @@ export const en: Dictionary = {
     },
     privacy: {
       title: "Your code stays on your Mac",
-      text: "The analysis runs on your computer and your hours are stored there. The app has no networking code.",
+      text: "The analysis runs on your computer and your hours are stored there. The app has no networking code. An optional account is planned to use it from the web, mobile or Windows too; without it everything keeps working the same.",
     },
     contact: {
       title: "Interested?",

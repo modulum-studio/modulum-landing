@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { loadOgFonts } from "@/lib/og-fonts";
 
-export const alt = "Worklog — hours suggested from your Git commits, a macOS app in development";
+export const alt = "Worklog — hours suggested from your Git commits and meetings, a macOS app in development";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,7 +27,7 @@ export default async function WorklogOpengraphImage() {
           <div style={{ fontSize: 30, marginLeft: 16, color: "#525252", fontWeight: 600 }}>Modulum Studio</div>
         </div>
         <div style={{ fontSize: 132, fontWeight: 700, letterSpacing: -5, lineHeight: 1 }}>Worklog</div>
-        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>Your hours, suggested from your commits</div>
+        <div style={{ fontSize: 40, color: "#737373", marginTop: 28 }}>Your hours, suggested from your commits and meetings</div>
         <div style={{ display: "flex", marginTop: 44 }}>
           {["macOS", "SwiftUI", "In development"].map((l) => (
             <div

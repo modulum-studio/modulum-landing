@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
 import WorklogContent from "@/components/worklog/WorklogContent";
 
-const title = "Worklog — Hours suggested from your Git commits";
+const title = "Worklog — Hours from your commits and meetings";
 const description =
   "A native macOS app that drafts your working hours from Git commits and calendar meetings, and creates reports and pro formas. In development.";
 

@@ -75,10 +75,10 @@ const projects: Project[] = [
     linkKind: "github",
   },
   {
-    id: "financialManager",
-    title: "Financial Manager",
-    tags: ["Vue 3", "TypeScript", "Vite", "Pinia", "Supabase"],
-    link: "https://github.com/Ivanmw97/financial-manager",
+    id: "cuadra",
+    title: "Cuadra",
+    tags: ["Vue 3", "TypeScript", "Vite", "Pinia", "Firebase"],
+    link: "https://github.com/Ivanmw97/cuadra",
     linkKind: "github",
   },
   {

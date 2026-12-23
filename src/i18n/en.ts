@@ -81,10 +81,10 @@ export const en: Dictionary = {
         short: "Real-time cryptocurrency tracking with live prices and interactive charts.",
         full: "A mobile application developed in Kotlin for real-time cryptocurrency tracking. Features live price monitoring, detailed cryptocurrency information with interactive charts, search functionality, favorites management, and dynamic themes. Built with MVVM architecture, Jetpack Compose, and modern Android development practices.",
       },
-      financialManager: {
+      cuadra: {
         type: "Web Application",
-        short: "Personal finance dashboard for tracking expenses and budgets.",
-        full: "A modern web application to track your personal finances, monitor spending, and stay on top of your budget. Built with Vue 3, TypeScript, and Vite for speed, simplicity, and scalability. Features dashboard with real-time overview, budget management, and visual charts with Supabase integration.",
+        short: "Personal finance app for accounts, budgets and shared expenses.",
+        full: "A personal finance web app to keep track of accounts and cards, budgets, goals, debts and recurring expenses, with shared spaces to split costs. Built with Vue 3, TypeScript and Vite, using Firebase for authentication and data. It works as a guest with no account, or signed in to keep your data in the cloud.",
       },
       kompkit: {
         type: "Cross-Platform Toolkit",

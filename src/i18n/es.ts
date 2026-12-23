@@ -81,10 +81,10 @@ export const es: Dictionary = {
         short: "Seguimiento de criptomonedas en tiempo real con precios en vivo y gráficos interactivos.",
         full: "Una aplicación móvil desarrollada en Kotlin para el seguimiento de criptomonedas en tiempo real. Incluye precios en vivo, información detallada de cada criptomoneda con gráficos interactivos, búsqueda, favoritos y temas dinámicos. Construida con arquitectura MVVM, Jetpack Compose y prácticas modernas de desarrollo Android.",
       },
-      financialManager: {
+      cuadra: {
         type: "Aplicación web",
-        short: "Panel de finanzas personales para controlar gastos y presupuestos.",
-        full: "Una aplicación web moderna para llevar tus finanzas personales, controlar los gastos y mantener el presupuesto al día. Construida con Vue 3, TypeScript y Vite por velocidad, simplicidad y escalabilidad. Incluye un panel con resumen en tiempo real, gestión de presupuestos y gráficos con integración de Supabase.",
+        short: "App de finanzas personales con cuentas, presupuestos y gastos compartidos.",
+        full: "Una aplicación web de finanzas personales para llevar cuentas y tarjetas, presupuestos, metas, deudas y gastos fijos, con espacios compartidos para repartir gastos. Construida con Vue 3, TypeScript y Vite, con Firebase para la autenticación y los datos. Funciona como invitado sin cuenta, o con sesión iniciada para guardar tus datos en la nube.",
       },
       kompkit: {
         type: "Toolkit multiplataforma",

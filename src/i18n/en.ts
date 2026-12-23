@@ -24,7 +24,7 @@ export const en: Dictionary = {
         extendedInfo: [
           "Next.js, Astro and Vue 3",
           "TypeScript and Tailwind, always",
-          "Supabase and PostgreSQL behind it",
+          "Supabase, Firebase and PostgreSQL behind it",
           "Details, motion and small interactions",
         ],
       },

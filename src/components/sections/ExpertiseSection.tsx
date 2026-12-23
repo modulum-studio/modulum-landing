@@ -41,7 +41,7 @@ const areas = [
   },
   {
     icon: <DatabaseIcon />,
-    tools: ["Supabase", "PostgreSQL", "Ktor", "APIs"],
+    tools: ["Supabase", "Firebase", "PostgreSQL", "Ktor", "APIs"],
   },
 ];
 

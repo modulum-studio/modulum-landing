@@ -76,6 +76,11 @@ export const en: Dictionary = {
         short: "Cross-platform padel match tracker with offline-first architecture.",
         full: "Track your padel journey with simplicity and privacy. A cross-platform Flutter app supporting 6 languages, offline-first architecture, and clean Material Design interface for recording matches, managing players, and viewing statistics.",
       },
+      cuadraMobile: {
+        type: "Mobile App",
+        short: "Personal finance app for Android and iOS, in light and dark mode.",
+        full: "The mobile app for Cuadra, my personal finance project: accounts, debts, savings, budgets and shared spaces to split costs. Built with Flutter and Riverpod, it shares Firebase and the data model with the web app, and includes a demo mode with sample data and no account needed.",
+      },
       cryptotracker: {
         type: "Mobile Application",
         short: "Real-time cryptocurrency tracking with live prices and interactive charts.",

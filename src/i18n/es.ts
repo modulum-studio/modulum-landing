@@ -76,6 +76,11 @@ export const es: Dictionary = {
         short: "Registro de partidos de pádel multiplataforma con arquitectura offline-first.",
         full: "Sigue tu camino en el pádel con sencillez y privacidad. Una app multiplataforma en Flutter con 6 idiomas, arquitectura offline-first y una interfaz limpia en Material Design para registrar partidos, gestionar jugadores y ver estadísticas.",
       },
+      cuadraMobile: {
+        type: "App móvil",
+        short: "App de finanzas personales para Android e iOS, en modo claro y oscuro.",
+        full: "La app móvil de Cuadra, mi proyecto de finanzas personales: cuentas, deudas, ahorros, presupuestos y espacios compartidos para repartir gastos. Hecha con Flutter y Riverpod, comparte Firebase y el modelo de datos con la web, e incluye un modo demostración con datos de ejemplo y sin necesidad de cuenta.",
+      },
       cryptotracker: {
         type: "Aplicación móvil",
         short: "Seguimiento de criptomonedas en tiempo real con precios en vivo y gráficos interactivos.",

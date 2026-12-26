@@ -61,6 +61,14 @@ const projects: Project[] = [
     main: true,
   },
   {
+    id: "cuadraMobile",
+    title: "Cuadra Mobile",
+    tags: ["Flutter", "Dart", "Riverpod", "Firebase"],
+    link: "https://github.com/Ivanmw97/cuadra-app",
+    linkKind: "github",
+    status: "development",
+  },
+  {
     id: "worklog",
     title: "Worklog",
     tags: ["Swift 6", "SwiftUI", "macOS", "Git"],
